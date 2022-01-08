@@ -10,4 +10,8 @@ curl -Lo kubectl https://storage.googleapis.com/kubernetes-release/release/$(cur
 chmod +x kubectl
 mv kubectl /usr/local/bin/
 
+wget https://github.com/instrumenta/kubeval/releases/latest/download/kubeval-linux-amd64.tar.gz
+tar xf kubeval-linux-amd64.tar.gz
+mv kubeval /usr/local/bin
+
 rm -rf /.build
